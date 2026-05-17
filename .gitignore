@@ -1,0 +1,7 @@
+*.db
+/sqlite3.exe
+*.o
+examples/example1_gr13_VekoYaroslav.exe
+examples/example1_gr13_VekoYaroslav
+project5/app.exe
+project5/app
