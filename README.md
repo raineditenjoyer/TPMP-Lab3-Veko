@@ -15,7 +15,9 @@
 Из корня репозитория:
 
 ```bash
-gcc -std=c99 -Wall -I. sqlite3.c examples/example1_gr13_VekoYaroslav.c -o examples/example1_gr13_VekoYaroslav -lm -lpthread
+gcc -std=c99 -Wall -I. sqlite3.c examples/example1_gr13_VekoYaroslav.c -o examples/example1_gr13_VekoYaroslav -lm -pthread
+gcc -std=c99 -Wall -I. sqlite3.c examples/example2_gr13_VekoYaroslav.c -o examples/example2_gr13_VekoYaroslav -lm -pthread
+gcc -std=c99 -Wall -I. sqlite3.c examples/example3_gr13_VekoYaroslav.c -o examples/example3_gr13_VekoYaroslav -lm -pthread
 ```
 
 ## Сборка проекта задания 5
@@ -25,3 +27,4 @@ gcc -std=c99 -Wall -I. sqlite3.c examples/example1_gr13_VekoYaroslav.c -o exampl
 ```bash
 make
 ```
+
